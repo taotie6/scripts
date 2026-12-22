@@ -1,0 +1,55 @@
+{
+  "id": "taotie6.youzhiyouxing-token",
+  "name": "有知有行 Token 获取",
+  "author": "taotie6",
+  "repo": "https://github.com/taotie6/scripts",
+  "apps": [
+    {
+      "id": "youzhiyouxing_token",
+      "name": "有知有行 Token",
+      "keys": [
+        "youzhiyouxing_token",
+        "youzhiyouxing_authorization",
+        "youzhiyouxing_token_source",
+        "youzhiyouxing_token_updated_at"
+      ],
+      "settings": [
+        {
+          "id": "youzhiyouxing_token",
+          "name": "Access Token",
+          "val": "",
+          "type": "text",
+          "desc": "自动抓取写入，提取自 x-Authorization: Bearer <token> 中的 token 部分"
+        },
+        {
+          "id": "youzhiyouxing_authorization",
+          "name": "Authorization 原值",
+          "val": "",
+          "type": "textarea",
+          "desc": "自动抓取写入的完整请求头值，通常为 Bearer <token>"
+        },
+        {
+          "id": "youzhiyouxing_token_source",
+          "name": "Token 来源",
+          "val": "",
+          "type": "text",
+          "desc": "最近一次抓到 Token 的请求头或查询参数名称"
+        },
+        {
+          "id": "youzhiyouxing_token_updated_at",
+          "name": "更新时间",
+          "val": "",
+          "type": "text",
+          "desc": "最近一次 Token 更新的 ISO 时间"
+        }
+      ],
+      "author": "taotie6",
+      "repo": "https://raw.githubusercontent.com/taotie6/scripts/main/scripts/youzhiyouxing_token.js",
+      "script": "https://raw.githubusercontent.com/taotie6/scripts/main/scripts/youzhiyouxing_token.js",
+      "icons": [
+        "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/appstore.png",
+        "https://raw.githubusercontent.com/NobyDa/mini/master/Color/appstore.png"
+      ]
+    }
+  ]
+}
