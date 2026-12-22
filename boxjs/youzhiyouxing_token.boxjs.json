@@ -19,21 +19,21 @@
           "name": "Access Token",
           "val": "",
           "type": "text",
-          "desc": "自动抓取写入，提取自 x-Authorization: Bearer <token> 中的 token 部分"
+          "desc": "自动抓取写入。来自登录响应 token、用户信息 renew_token 或请求头 Authorization: Bearer <token> 中的 token 部分"
         },
         {
           "id": "youzhiyouxing_authorization",
           "name": "Authorization 原值",
           "val": "",
           "type": "textarea",
-          "desc": "自动抓取写入的完整请求头值，通常为 Bearer <token>"
+          "desc": "自动抓取写入的完整 Authorization 值，通常为 Bearer <token>（响应抓取时由脚本自动拼接）"
         },
         {
           "id": "youzhiyouxing_token_source",
           "name": "Token 来源",
           "val": "",
           "type": "text",
-          "desc": "最近一次抓到 Token 的请求头或查询参数名称"
+          "desc": "最近一次抓到 Token 的来源：header:... / query:... / response:..."
         },
         {
           "id": "youzhiyouxing_token_updated_at",
